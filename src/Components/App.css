@@ -1,0 +1,157 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.info{
+    width: 40%;
+    gap: 20px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    padding-left: -10px; 
+    
+}
+
+h1{
+    font-size: 40px;
+    
+}
+p{
+    font-size: 18px;
+    
+    word-spacing: 2px;
+    padding-left: 110px;
+}
+
+.photo{
+    width: 40%;
+    background-color: aquamarine;
+    margin: 30px;
+    height: 200px;
+}
+
+.animated-text{
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+}
+
+.animated-text span{
+    position: relative;
+}
+
+.animated-text span::before{
+    content: "Youtuber";
+    color: rgb(12 74 110 / var(--tw-text-opacity, 1));
+     animation: words 20s infinite;
+}
+
+.animated-text span::after{
+    content: "";
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    background-color: white;
+    border-left: 2px solid blue;
+    right: -8px;
+    animation: cursor .8s infinite, typing 20s steps(14) infinite;
+}
+
+@keyframes cursor {
+    to{
+        border-left: 2px solid #ff7f5000;
+    }
+}
+
+@keyframes words {
+    0%,20%{
+        content: "Developer";
+    }
+    21%,40%{
+        content: "Freelancer";
+    }
+    41%,60%{
+        content: "Designer";
+    }
+    61%,80%{
+        content: "Frontend";
+    }
+    81%,100%{
+        content: "Backend"; 
+    }
+}
+
+@keyframes typing {
+    10%,15%,30%,35%,50%,55%,70%,75%,90%,95%{
+        width: 0;
+    }
+    5%,20%,25%,40%,45%,60%,65%,80%,85%{
+        width: calc(100% + 8px);
+    }
+}
+
+
+
+.profile-container{
+    width: 30%;
+    height: 50vh;
+    object-fit: contain;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+}
+
+.profile-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.buttons{
+    width: 90%;
+    margin-left: 82px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-link{
+  margin-left: 10px;
+  border: 1px solid rgb(12 74 110 / var(--tw-text-opacity, 1));;
+}
+
+a {
+  color: rgb(12 74 110 / var(--tw-text-opacity, 1));
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.15em;
+  display: inline-block;
+  padding: 15px 20px;
+  position: relative;
+}
+a:after {    
+  background: none repeat scroll 0 0 transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: rgb(12 74 110 / var(--tw-text-opacity, 1));
+  transition: width 0.3s ease 0s, left 0.3s ease 0s;
+  width: 0;
+}
+a:hover:after { 
+  width: 100%; 
+  left: 0; 
+}
